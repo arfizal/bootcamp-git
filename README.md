@@ -6,3 +6,4 @@ Belajar git workflow lokal.
 ## Diubah dari laptop
 ## Senarai Arahan
 - git init / git add / git commit
+## Diubah dari salinan kedua
